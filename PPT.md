@@ -1,4 +1,4 @@
-지금까지 제작했던 발표 자료 입니다.
+지금까지 제작했던 발표 자료 입니다.   
 This is the presentation material that I have produced so far.
 
 ## [1주차 발표자료(week01)](https://www.miricanvas.com/v/11uo8sf)
