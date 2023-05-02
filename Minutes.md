@@ -1,4 +1,4 @@
-지금까지 작성한 회의록 입니다.
+지금까지 작성한 회의록 입니다.   
 This is the minutes we've made so far.
 
 ## [3/13 회의록(week01)](https://piquant-dugout-1c4.notion.site/3-13-1f4b33e2629845f9be11fd6537111cb5)
