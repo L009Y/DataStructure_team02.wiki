@@ -1,1 +1,0 @@
-[1주차 발표자료(week01 ppt)](https://www.miricanvas.com/v/11uo8sf)
