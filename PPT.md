@@ -1,13 +1,13 @@
 지금까지 제작했던 발표 자료 입니다.
 This is the presentation material that I have produced so far.
 
-[# 1주차 발표자료(week01)](https://www.miricanvas.com/v/11uo8sf)
+# [1주차 발표자료(week01)](https://www.miricanvas.com/v/11uo8sf)
 
 ***
-[# 2주차 발표자료(week02)](https://www.miricanvas.com/v/11vfs3p)
+# [2주차 발표자료(week02)](https://www.miricanvas.com/v/11vfs3p)
 
 ***
-[# 3주차 발표자료(week03)](https://www.miricanvas.com/v/11wdnky)
+# [3주차 발표자료(week03)](https://www.miricanvas.com/v/11wdnky)
 
 ***
-[# 4주차 발표자료](https://www.miricanvas.com/v/11zt97f)
+# [4주차 발표자료](https://www.miricanvas.com/v/11zt97f)
