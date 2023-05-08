@@ -10,6 +10,6 @@
 * 김태흔(DDudu1) - 알고리즘 설계    
 * 이창민(fkffk5243) - 알고리즘 설계 
 ## 기타
-* 언어 - Python (GUI구현 : pyqt5)
+* 사용 언어 - Python (GUI구현 : pyqt5)
 
 
