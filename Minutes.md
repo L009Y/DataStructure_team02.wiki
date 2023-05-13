@@ -26,3 +26,5 @@ This is the minutes we've made so far.
 ## [5/4 회의록(week05)](https://www.notion.so/5-4-c985e66791a647fe9dfe7f90ef146208?pvs=4)
 
 ***
+
+[5/10 회의록(week06)](https://piquant-dugout-1c4.notion.site/5-10-43ed61f88d2d47adabb732cbdaa3ba2b)
