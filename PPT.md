@@ -13,4 +13,4 @@ This is the presentation material that I have produced so far.
 
 ## [6주차 발표 자료(week06)](https://www.miricanvas.com/v/121g3sw)
 
-## [The Final Report On Data Structure Library Development   8주차 발표 자료(week08)](https://piquant-dugout-1c4.notion.site/The-Final-Report-On-Data-Structure-Library-Development-086bae30a659474fa372ce8b6c1c7335)
+## [The Final Report On Data Structure Library Development(08)](https://piquant-dugout-1c4.notion.site/The-Final-Report-On-Data-Structure-Library-Development-086bae30a659474fa372ce8b6c1c7335)
