@@ -495,7 +495,6 @@ Full_recommend_seat | 예약할 것 인지 질문
 yes_or_no | 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
 
 ```
-    # 구글처럼 창 변경 - 관에 따라 ui 창 변경
     def change_window(self):
         # 기존 위젯 삭제
         self.centralWidget().setParent(None)
@@ -522,7 +521,6 @@ yes_or_no | 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
         self.Back.clicked.connect(self.Back_widget)
             
     # ==========================================================================================
-    # 다시 제일 처음 창으로 변경
     def change_window_reverse(self):
         # 새 창 닫기
         self.dialog1.close()
@@ -542,8 +540,6 @@ yes_or_no | 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
         self.Event_Connect()
 
     # ==========================================================================================
-    # naver처럼 새로운 창 열기
-    # 고객 정보 입력 창 열기
     def open_login(self):
         self.dialog1 = QDialog(self)
         loadUi(path + 'login_fixed1.ui', self.dialog1)
@@ -551,7 +547,6 @@ yes_or_no | 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
         self.dialog1.exec_()    
         
     # ==========================================================================================
-    # 뒤로가기 함수
     def Back_widget(self):
         # 기존 위젯 삭제
         self.centralWidget().setParent(None)
@@ -568,7 +563,6 @@ yes_or_no | 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
         self.Event_Connect()
         
     # ==========================================================================================
-    # 노드 관리 gui 열기
     def Manage_Node(self):
         # 기존 위젯 삭제
         self.centralWidget().setParent(None)
@@ -589,7 +583,6 @@ yes_or_no | 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
                 self.show_node.append(str_info)
         
     # ==========================================================================================
-    # 노드의 고객 이름 정보 입력 받는 함수
     def delete_node(self):
         Input_name = self.delete_name.text()
         linkedLists = [Suzume, Exorcist, Lala_Land, John_Wick_4, Guardians_of_the_Galaxy3]
@@ -620,12 +613,17 @@ yes_or_no | 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
         # --------------------------------------------------------------------------------------
         # 노드 삭제 후, 예약
 ```
-
 ***
-
+함수명 | 기능
+---- | ----
+change_window | 관에 따라 ui 창 변경
+change_window_reverse | 다시 제일 처음 창으로 변경
+open_login | 고객 정보 입력 창 열기
+Back_widget | 뒤로가기 함수
+Manage_Node | 노드 관리 GUI 관련 함수
+delete_node | 노드의 고객 이름 정보 입력 받는 함수
 ```
     # 이벤트 연결 함수 : 위젯 양이 많아 외관 상 밑으로 보냄.
-    # 영화 선택 Gui에서, 각 버튼에 이벤트를 연결하는 함수
     def Event_Connect(self):
         time_buttons = [
             self.Time1, self.Time2, self.Time3, self.Time4, self.Time5, self.Time6,     \
@@ -770,6 +768,11 @@ yes_or_no | 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
             seat.clicked.connect(self.Seat_Button)
 ```
 ***
+함수명 | 기능
+---- | ----
+Event_Connect | 각 버튼에 이벤트 연결 함수
+Event_Connect_n | n번 관의 이벤트 연결 함수
+
 ```
 if __name__ == "__main__":
     app = QApplication([])
