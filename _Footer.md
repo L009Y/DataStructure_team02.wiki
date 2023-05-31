@@ -148,6 +148,8 @@ class List_Queue:
                     temp_Node = temp_Node.next  # 다음 노드를 가리키도록 설정
             return
 ```
+***
+
 # And so on
 ## Infotmation
 ```python
