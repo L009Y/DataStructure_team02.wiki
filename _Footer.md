@@ -267,7 +267,7 @@ Exorcist | 공포
 Lala_Land | 음악
 John_Wick_4 | 액션
 
-temp_Movie : 임시 movie 클래스
+* temp_Movie : 임시 movie 클래스
 
 함수명 | 기능
 ---- | ----
@@ -291,20 +291,24 @@ class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
 
-        # 초기 UI 파일 로드
         loadUi(path + 'movie_selection_fixed2.ui', self)
         
-        # 스크롤 기능
         scroll_area = QScrollArea()
         scroll_area.setWidget(self.groupBox)
         self.setCentralWidget(scroll_area)
         
-        # 버튼 클릭 이벤트 연결 함수 호출
         self.Event_Connect()
+```
+***
+### MainWindow
+기능 | 설명
+---- | ----
+loadUi | 초기 UI 파일 불러오기
+scroll | 스크롤 기능 관련
+Event_Connect | 버튼 클릭 이벤트 연결 함수 호출
 
 
-# ==============================================================================================
-# ==============================================================================================
+```
     # 영화, 관, 시간 선택 함수
     def Movie_Button(self):
         sender = self.sender()
@@ -378,10 +382,31 @@ class MainWindow(QMainWindow):
         temp_Movie.reset()
         
         self.change_window_reverse()
-    
-# ==============================================================================================
-# ==============================================================================================
-    # 좌석 gui를 열 때, 추천 자리를 색칠하도록 하는 함수
+```
+***
+### Movie_Button
+변수명 | 내용
+---- | ----
+sender | ?
+groupbox | ?
+time | 상영 시간
+movie | 영화명
+jangre | 영화 장르
+
+### Seat_Button
+변수명 | 내용
+---- | ----
+sender | ?
+name | 이름
+
+### User_Info_Button
+변수명 | 내용
+---- | ----
+name | 이름
+phone | 전화번호
+passwd | 패스워드
+
+```
     def paint_recommend_seat(self, jangre, theater):
         recommend_Seats = recommend_Seat_table.get((jangre, theater))
         for recommend_Seat in recommend_Seats:
@@ -390,7 +415,6 @@ class MainWindow(QMainWindow):
                 target_button.setStyleSheet(recommend_Seat_Color[jangre])
 
     # ==========================================================================================
-    # 좌석 gui를 열 때, 이미 예매된 좌석의 경우 클릭이 안되도록 비활성화하는 함수
     def Exist_Seat(self, movie, jangre, theater, time):
         movie -= 1
         recommend_Seats = recommend_Seat_table.get((jangre, theater))
@@ -423,7 +447,6 @@ class MainWindow(QMainWindow):
                 target_button.setStyleSheet("background-color: rgb(188, 188, 188);")
    
     # ==========================================================================================
-    # 예약할 것 인지 질문
     def Full_recommend_seat(self, movie, jangre, theater, time):
         recommend_seats = recommend_Seat_table.get((jangre, theater))
         
@@ -454,7 +477,6 @@ class MainWindow(QMainWindow):
             self.dialog2.exec_()
             
     # ==========================================================================================    
-    # 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
     def yes_or_no(self):
         sender = self.dialog2.sender()
         
@@ -463,9 +485,16 @@ class MainWindow(QMainWindow):
         Book_yes_or_no = sender.text()
         
         self.dialog2.close()
-    
-# ==============================================================================================
-# ==============================================================================================
+```
+***
+함수명 | 기능
+---- | ----
+paint_recommend_seat | 좌석 gui를 열 때, 추천 자리를 색칠하는 함수
+Exist_Seat | 좌석 gui를 열 때, 이미 예매된 좌석의 경우 클릭이 안되도록 비활성화하는 함수
+Full_recommend_seat | 예약할 것 인지 질문
+yes_or_no | 예, 아니오 버튼 클릭 시, 예약 여부 창 닫기
+
+```
     # 구글처럼 창 변경 - 관에 따라 ui 창 변경
     def change_window(self):
         # 기존 위젯 삭제
@@ -590,10 +619,11 @@ class MainWindow(QMainWindow):
         
         # --------------------------------------------------------------------------------------
         # 노드 삭제 후, 예약
-        
+```
 
-# ==============================================================================================
-# ==============================================================================================
+***
+
+```
     # 이벤트 연결 함수 : 위젯 양이 많아 외관 상 밑으로 보냄.
     # 영화 선택 Gui에서, 각 버튼에 이벤트를 연결하는 함수
     def Event_Connect(self):
@@ -738,10 +768,9 @@ class MainWindow(QMainWindow):
         
         for seat in seat_button5:
             seat.clicked.connect(self.Seat_Button)
-            
-# ==============================================================================================
-# ==============================================================================================
-
+```
+***
+```
 if __name__ == "__main__":
     app = QApplication([])
     window = MainWindow()
