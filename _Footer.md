@@ -153,23 +153,6 @@ class List_Queue:
 # And so on
 ## Infotmation
 ```python
-# -------------------------------
-# Movie
-# 영화 미정 : -1 (초기값)
-# Suzume : 1
-# Exorcist : 2
-# Lala_Land : 3
-# John_Wick_4 : 4
-# Guardians_of_the_Galaxy3 : 5
-# -------------------------------
-# Jangre
-# Suzume : 외국자막
-# Exorcist : 공포
-# Lala_Land : 음악
-# John_Wick_4 : 액션
-# Guardians_of_the_Galaxy3 : sf
-# -------------------------------
-
 class Movie:
     def __init__(self):
         self.Movie_num = -1
@@ -201,6 +184,25 @@ class Movie:
         self.Client_number = ""
         self.passwd = ""
 ```
+### 영화(movie)
+영화명 | 해당 값
+---- | ----
+영화 미정 | -1 (초기값)
+Suzume | 1
+Exorcist | 2
+Lala_Land | 3
+John_Wick_4 | 4
+Guardians_of_the_Galaxy3 | 5
+
+### 장르(jangre)
+영화명 | 장르
+---- | ----
+Suzume | 외국자막
+Exorcist | 공포
+Lala_Land | 음악
+John_Wick_4 | 액션
+Guardians_of_the_Galaxy3 | sf
+
 ## Reservation
 ```python
 from data_structure.Linked_List import *
