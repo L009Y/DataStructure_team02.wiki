@@ -84,6 +84,18 @@ class linked_list:
             raise IndexError("Index out of range")
         current.data = data
 ```
+함수명 | 기능
+---- | ----
+__init__ | 빈 헤드로 연결된 목록을 초기화
+append | 연결된 목록의 끝에 주어진 데이터가 있는 노드를 추가
+prepend | 연결된 목록의 시작 부분에 주어진 데이터가 있는 노드를 추가
+delete | 연결 리스트에서 주어진 데이터를 가진 노드를 삭제
+get | 주어진 인덱스에 있는 노드를 반환
+display | 연결 리스트의 모든 노드를 출력
+count_nodes | 연결된 목록의 노드 수를 계산
+__getitem__ | 인덱싱을 사용하여 연결된 목록의 요소에 액세스
+__setitem__ | 인덱싱을 사용하여 연결된 목록의 요소를 설정
+
 
 ## Queue_plus
 ```python
@@ -165,24 +177,6 @@ class Movie:
         self.Client_name = ""
         self.Client_number = ""
         self.passwd = ""
-        
-    def display(self):
-        print(self.Movie_num)
-        print(self.Jangre)
-        print(self.theater)
-        print(self.time)
-        print(self.Seat_name)
-        print(self.Client_name)
-        
-    def reset(self):
-        self.Movie_num = -1
-        self.Jangre = ""
-        self.theater = ""
-        self.time = ""
-        self.Seat_name = ""
-        self.Client_name = ""
-        self.Client_number = ""
-        self.passwd = ""
 ```
 ### 영화(movie)
 영화명 | 해당 값
@@ -225,17 +219,14 @@ Lala_Land = linked_list()    # 음악
 John_Wick_4 = linked_list()  # 액션
 Guardians_of_the_Galaxy3 = linked_list()     # sf
 
-# 임시 Movie class
 temp_Movie = Movie()
 
-# 영화 선택 button을 click 시, temp_Movie에 영화, 장르, 관, 시간 정보 저장
 def movie_click_button(movie, jangre, theater, time):
     temp_Movie.Movie_num = movie
     temp_Movie.Jangre = jangre
     temp_Movie.theater = theater
     temp_Movie.time = time
 
-# 좌석 선택 button을 click 시, 좌석 정보 저장
 def seat_click_button(seat):
     temp_Movie.Seat_name = seat
     
@@ -261,6 +252,30 @@ def user_info_click_button(name, number, passwd):
     else:
         print("영화 없음!")
 ```
+클래스 | 영화명
+---- | ----
+Book_class1 | 스즈메
+Book_class2 | 엑소시스트
+Book_class3 | 라라랜드
+Book_class4 | 존 윅 4
+Book_class5 | 가오갤3
+
+영화 | 장르
+---- | ----
+Suzume | 외국자막
+Exorcist | 공포
+Lala_Land | 음악
+John_Wick_4 | 액션
+
+temp_Movie : 임시 movie 클래스
+
+함수명 | 기능
+---- | ----
+movie_click_button | 영화, 장르, 관, 시간 정보 저장함수
+seat_click_button | 좌석 정보 저장 함수
+user_info_click_button | 고객 정보 저장 및 노드 추가 함수 
+
+
 ## Pyqt5
 ```python
 path = "C:\\Users\\admin\\Desktop\\파이썬\\ui_module\\"
@@ -732,62 +747,4 @@ if __name__ == "__main__":
     window = MainWindow()
     window.show()
     app.exec()
-```
-## Table
-```python
-Select_Movie = {            # 영화 종류를 정수 구분
-    "Suzume": int(1),
-    "Exorcist": int(2),
-    "Lala_Land": int(3),
-    "John_Wick_4": int(4),
-    "Guardians_of_the_Galaxy3": int(5)
-}
-
-Select_Jangre = {           # 영화에 따른 장르 구분
-    1: "외국자막",
-    2: "공포",
-    3: "음악",
-    4: "액션",
-    5: "sf"
-}
-
-recommend_Seat_table = {    # 장르, 관에 따른 추천 좌석 구분
-    ("외국자막", "1관"): ["E3", "E4", "E5", "E6", "F3", "F4", "F5", "F6", "G3", "G4", "G5", "G6"],
-    ("외국자막", "2관"): ["D2", "D3", "D4", "D5", "E2", "E3", "E4", "E5", "F2", "F3", "F4", "F5"],
-    ("외국자막", "3관"): ["D3", "D4", "D5", "D6", "E3", "E4", "E5", "E6"],
-    ("외국자막", "4관"): ["F4", "F5", "F6", "F7", "G4", "G5", "G6", "G7", "H4", "H5", "H6", "H7", "I4", "I5", "I6", "I7"],
-    ("외국자막", "5관"): ["D2", "D3", "D4", "D5", "E2", "E3", "E4", "E5", "F2", "F3", "F4", "F5"],
-    
-    ("공포", "1관"): ["I3", "I4", "I13", "I14", "J3", "J4", "J13", "J14"],
-    ("공포", "2관"): ["H1", "H2", "H12", "H13", "I1", "I2", "I12", "I13"],
-    ("공포", "3관"): ["F3", "F4", "F15", "F16", "G3", "G4", "G15", "G16"],
-    ("공포", "4관"): ["P1", "P2", "P13", "P14", "Q1", "Q2", "Q13", "Q14"],
-    ("공포", "5관"): ["M1", "M2", "M13", "M14", "N1", "N2", "N13", "N14"],
-    
-    ("음악", "1관"): ["I6", "I7", "I8", "I9", "I10", "I11", "J6", "J7", "J8", "J9", "J10", "J11"],
-    ("음악", "2관"): ["H5", "H6", "H7", "H8", "H9", "I5", "I6", "I7", "I8", "I9"],
-    ("음악", "3관"): ["F7", "F8", "F9", "F10", "F11", "G7", "G8", "G9", "G10", "G11"],
-    ("음악", "4관"): ["O6", "O7", "O8", "O9", "O10", "O11", "P6", "P7", "P8", "P9", "P10", "P11", "Q6", "Q7", "Q8", "Q9", "Q10", "Q11"],
-    ("음악", "5관"): ["L4", "L5", "L6", "L7", "L8", "L9", "M4", "M5", "M6", "M7", "M8", "M9", "N4", "N5", "N6", "N7", "N8", "N9"],
-
-    ("액션", "1관"): ["C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11", "C12", "C13", "D4", "D5", "D6", "D7", "D8", "D9", "D10", "D11", "D12", "D13"],
-    ("액션", "2관"): ["C4", "C5", "C6", "C7", "C8", "C9", "C10", "D4", "D5", "D6", "D7", "D8", "D9", "D10"],
-    ("액션", "3관"): ["B6", "B7", "B8", "B9", "B10", "B11", "B12", "C6", "C7", "C8", "C9", "C10", "C11", "C12"],
-    ("액션", "4관"): ["C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11", "C12", "D4", "D5","D6", "D7", "D8", "D9", "D10", "D11", "D12", "E4", "E5", "E6", "E7", "E8", "E9", "E10", "E11", "E12"],
-    ("액션", "5관"): ["C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11", "D4", "D5", "D6", "D7", "D8", "D9", "D10", "D11", "E4", "E5", "E6", "E7", "E8", "E9", "E10", "E11"],
-    
-    ("sf", "1관"): ["G7", "G8", "G9", "G10", "H7", "H8", "H9", "H10", "I7", "I8", "I9", "I10"],
-    ("sf", "2관"): ["F6", "F7", "F8", "G6", "G7", "G8", "H6", "H7", "H8"],
-    ("sf", "3관"): ["E7", "E8", "E9", "E10", "F7", "F8", "F9", "F10"],
-    ("sf", "4관"): ["K7", "K8", "K9", "L7", "L8", "L9", "M7", "M8", "M9"],
-    ("sf", "5관"): ["J5", "J6", "J7", "J8", "K5", "K6", "K7", "K8", "L5", "L6", "L7", "L8"]
-}
-
-recommend_Seat_Color = {    # 장르, 관에 따른 추천 좌석 구분
-    "외국자막": "border: 2.3px solid rgb(85, 170, 127);",
-    "공포": "border: 2.3px solid rgb(85, 67, 22);",
-    "음악": "border: 2.3px solid rgb(255, 170, 0);",
-    "액션": "border: 2.3px solid rgb(0, 85, 127);",
-    "sf": "border: 2.3px solid rgb(255, 105, 133);"
-}
 ```
