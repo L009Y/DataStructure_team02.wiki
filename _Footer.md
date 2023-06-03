@@ -387,8 +387,8 @@ Event_Connect | 버튼 클릭 이벤트 연결 함수 호출
 ### Movie_Button
 변수명 | 내용
 ---- | ----
-sender | ?
-groupbox | ?
+sender | 클릭시 신호를 보내는 용도
+groupbox | sender의 부모 gui
 time | 상영 시간
 movie | 영화명
 jangre | 영화 장르
@@ -396,7 +396,7 @@ jangre | 영화 장르
 ### Seat_Button
 변수명 | 내용
 ---- | ----
-sender | ?
+sender | 클릭시 신호를 보내는 용도
 name | 이름
 
 ### User_Info_Button
