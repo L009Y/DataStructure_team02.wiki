@@ -1,4 +1,4 @@
-## Infotmation
+# Infotmation
 ```python
 class Movie:
     def __init__(self):
@@ -32,7 +32,7 @@ Lala_Land | 음악
 John_Wick_4 | 액션
 Guardians_of_the_Galaxy3 | sf
 
-## Reservation
+# Reservation
 ```python
 Book_class1 = List_Queue()  # 스즈메
 Book_class2 = List_Queue()  # 엑소시스트
@@ -92,7 +92,7 @@ seat_click_button | 좌석 정보 저장 함수
 user_info_click_button | 고객 정보 저장 및 노드 추가 함수 
 
 
-## Pyqt5
+# Pyqt5
 ```python
 class MainWindow(QMainWindow):
     def __init__(self):
@@ -321,4 +321,3 @@ delete_node | 노드의 고객 이름 정보 입력 받는 함수
 Event_Connect | 각 버튼에 이벤트 연결 함수
 Event_Connect_n | n번 관의 이벤트 연결 함수
 ***
-```
