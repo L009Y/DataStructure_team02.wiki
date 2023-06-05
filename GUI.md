@@ -73,6 +73,7 @@ name | 이름
 phone | 전화번호
 passwd | 패스워드
 ***
+### other functions
 ```python
     def paint_recommend_seat(self, jangre, theater):
         recommend_Seats = recommend_Seat_table.get((jangre, theater))
