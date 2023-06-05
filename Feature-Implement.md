@@ -1,6 +1,6 @@
 프로그램이 작동하는데 필요한 기능을 구현한 코드와 그에 대한 설명입니다.
 
-# Infotmation
+# Infotmation.py
 ```python
 class Movie:
     def __init__(self):
@@ -34,7 +34,7 @@ Lala_Land | 음악
 John_Wick_4 | 액션
 Guardians_of_the_Galaxy3 | sf
 
-# Reservation
+# Reservation.py
 ```python
 Book_class1 = List_Queue()  # 스즈메
 Book_class2 = List_Queue()  # 엑소시스트
