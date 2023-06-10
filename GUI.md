@@ -1,5 +1,19 @@
 각 ui파일과 ui파일과 기능을 연결한 코드에 대한 설명입니다.
 
+# About ui 
+* GUI/ui_module/ 에 모든 ui 파일 존재
+### movie_selection_fixed2.ui
+* 총 5가지의 영화에 대한 상영 시간표
+* 원하는 영화와 시간을 선택할 수 있도록 구현
+### Theater_X.ui (X = 1,2,3,4,5)
+* 1관부터 5관까지 상영관 좌석 화면
+* 좌석 선택을 할 수 있는 버튼을 구현
+### login_fixed1.ui
+* 비회원 로그인창
+* 이름, 생년월일, 전화번호, 비밀번호를 입력 가능한 창 구현
+### book_seat.ui
+* 예매 중인 영화의 추천 자리가 매진 시, 다른 좌석의 예매 후 추천 좌석에 대한 예약을 진행 할 것인지 묻는 창.
+
 # Pyqt5.py
 ```python
 class MainWindow(QMainWindow):
